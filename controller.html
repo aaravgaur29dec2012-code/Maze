@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Maze Controller</title>
+
+<style>
+
+body{
+text-align:center;
+font-family:Arial;
+}
+
+button{
+width:120px;
+height:60px;
+font-size:20px;
+margin:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Phone Controller</h2>
+
+<button onclick="move('up')">⬆</button>
+<br>
+
+<button onclick="move('left')">⬅</button>
+<button onclick="move('right')">➡</button>
+
+<br>
+
+<button onclick="move('down')">⬇</button>
+
+<script>
+
+function move(dir){
+
+fetch("/move?direction="+dir)
+
+}
+
+</script>
+
+</body>
+
+</html>
